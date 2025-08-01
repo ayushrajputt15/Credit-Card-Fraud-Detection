@@ -33,3 +33,7 @@ The goal was to accurately classify whether a credit card transaction is fraudul
 - **imbalanced-learn (SMOTE)** — handling class imbalance
 
 ---
+
+**📥 Dataset not included** due to size.  
+Download from: https://www.kaggle.com/datasets/kartik2112/fraud-detection  
+Place `fraudTrain.csv` in the project root folder.
